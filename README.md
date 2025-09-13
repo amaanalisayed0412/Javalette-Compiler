@@ -45,7 +45,7 @@ State 80
 
 - This shift/reduce conflict occurs in the grammar involving the `EVar`, `EApp` and `ENullPtr` rules, all of which include a token of `Ident` type. This is not particularly harmful, because the lookahead provides the parser with the decision of whether to shift in favour of `EApp` and `ENullPtr` or reduce to `EVar`. If the lookahead is `(` or `)`, the parser will prefer to shift, not reduce. So instead of interpreting `Ident` immediately as a variable, the parser looks ahead to disambiguate function calls or null pointers.
 
-## Extensions Implemented (Submission C)
+## Extensions Implemented
 
 ### One-dimensional arrays:
   - Array declaration (e.g., `int[] arr;`)
